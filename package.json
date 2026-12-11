@@ -76,7 +76,7 @@
     "constructs": "^10.5.1"
   },
   "dependencies": {
-    "toml": "^3.0.0"
+    "toml": "^5.0.1"
   },
   "bundledDependencies": [
     "toml"
