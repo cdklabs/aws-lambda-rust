@@ -4,6 +4,8 @@
 
 ### RustFunction <a name="RustFunction" id="@cdklabs/aws-lambda-rust.RustFunction"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, aws-cdk-lib.aws_lambda.IFunction, aws-cdk-lib.aws_ec2.IConnectable, aws-cdk-lib.aws_iam.IGrantable, aws-cdk-lib.interfaces.aws_lambda.IFunctionRef, aws-cdk-lib.aws_ec2.IClientVpnConnectionHandler
+
 A Rust Lambda function.
 
 #### Initializers <a name="Initializers" id="@cdklabs/aws-lambda-rust.RustFunction.Initializer"></a>
@@ -45,6 +47,7 @@ new RustFunction(scope: Construct, id: string, props?: RustFunctionProps)
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#@cdklabs/aws-lambda-rust.RustFunction.toString">toString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#@cdklabs/aws-lambda-rust.RustFunction.with">with</a></code> | Applies one or more mixins to this construct. |
 | <code><a href="#@cdklabs/aws-lambda-rust.RustFunction.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/aws-lambda-rust.RustFunction.addEventSource">addEventSource</a></code> | Adds an event source to this function. |
 | <code><a href="#@cdklabs/aws-lambda-rust.RustFunction.addEventSourceMapping">addEventSourceMapping</a></code> | Adds an event source that maps to this AWS Lambda function. |
@@ -77,6 +80,27 @@ public toString(): string
 ```
 
 Returns a string representation of this construct.
+
+##### `with` <a name="with" id="@cdklabs/aws-lambda-rust.RustFunction.with"></a>
+
+```typescript
+public with(mixins: ...IMixin[]): IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="@cdklabs/aws-lambda-rust.RustFunction.with.parameter.mixins"></a>
+
+- *Type:* ...constructs.IMixin[]
+
+The mixins to apply.
+
+---
 
 ##### `applyRemovalPolicy` <a name="applyRemovalPolicy" id="@cdklabs/aws-lambda-rust.RustFunction.applyRemovalPolicy"></a>
 
