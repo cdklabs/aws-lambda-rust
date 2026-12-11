@@ -3598,10 +3598,10 @@ jsii-reflect@^1.143.0:
     oo-ascii-tree "^1.143.0"
     yargs "^17.7.3"
 
-jsii-rosetta@^5.9.78:
-  version "5.9.78"
-  resolved "https://registry.yarnpkg.com/jsii-rosetta/-/jsii-rosetta-5.9.78.tgz#baf8e704021a2db0456a5d72865618c61285b4aa"
-  integrity sha512-akGw1nqoM+hca9ZRIq2A1ZLhbqzI5JyI91/hl4T3jJRKsaC59HRXIka/3VxWfiHReDSWBXDBbhgUUkIYY2lAag==
+jsii-rosetta@^5.9.77:
+  version "5.9.79"
+  resolved "https://registry.yarnpkg.com/jsii-rosetta/-/jsii-rosetta-5.9.79.tgz#6d6197d6bc1e1dda329a9d07fab7b22101d8f1aa"
+  integrity sha512-Mnpe4fFuQlqwaP9vZOuTOLipRS2D7bp3m6p5WemNAvtX+IetOBFksbdrhFg9K2+M6QDxE+Zby/eghbIEhovsYQ==
   dependencies:
     "@jsii/check-node" "^1.143.0"
     "@jsii/spec" "^1.143.0"
@@ -4207,7 +4207,7 @@ prettier-linter-helpers@^1.0.1:
   dependencies:
     fast-diff "^1.1.2"
 
-prettier@^3.10.2:
+prettier@^3.10.1:
   version "3.10.2"
   resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
   integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
